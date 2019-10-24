@@ -1,0 +1,2 @@
+Welcome to the QouittowS-Front wiki!
+Novus SRGG at Domain www.qouittows.com is going to be massive functional and supporting to the global world and outer limits of the internet their expansion and all the human origin as we adapt together for interests along with any relationship; nonexploited causing loss to permanent. 
